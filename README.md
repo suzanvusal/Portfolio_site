@@ -29,12 +29,12 @@ Before you begin, ensure you have the following installed:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/iemafzalhassan/community_project.git
+git clone
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd community_project
+cd Portfolio_site
 ```
 
 3. Install dependencies:
