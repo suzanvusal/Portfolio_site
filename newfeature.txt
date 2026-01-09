@@ -1,0 +1,4 @@
+i will be adding a new project to this branch.
+*features list*
+1. a new project section as soon i complete the mega project.
+2. optimizing the overall portfoio with the recent tools and echnologies i have worked on.
